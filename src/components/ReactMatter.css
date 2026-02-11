@@ -1,0 +1,98 @@
+/* ================= SECTION ================= */
+.react-matter {
+  padding: 80px 40px;
+  background: #ffffff;                /* soft background */
+  border-radius: 12px;                /* rounded corners */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+  margin-bottom: 60px;
+}
+
+/* ================= FLEX LAYOUT ================= */
+.react-container {
+  max-width: 1400px;
+  margin: auto;
+  display: flex;
+  align-items: flex-start;            /* align text top with image */
+  gap: 50px;
+  flex-wrap: wrap;                     /* stack on mobile */
+}
+
+/* ================= LEFT TEXT ================= */
+.react-content {
+  flex: 1 1 650px;                    /* text takes most space */
+  text-align: left;
+  padding-right: 20px;
+}
+
+.react-content h2 {
+  font-size: 2.4rem;
+  margin-bottom: 20px;
+  color: #111827;
+  text-transform: uppercase;          /* heading in capital letters */
+}
+
+.react-content h3 {
+  font-size: 1.6rem;
+  margin: 20px 0 12px 0;
+  color: #000000;                     /* highlight color */
+  text-transform: uppercase;
+}
+
+.react-content p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #4b5563;
+  margin-bottom: 16px;
+}
+
+.react-content ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.react-content li {
+  margin-bottom: 10px;
+  line-height: 1.7;
+}
+
+/* ================= RIGHT IMAGE ================= */
+.satya-image {
+  flex: 0 0 350px;                    /* image width */
+  display: flex;
+  align-items: flex-start;
+}
+
+.satya-image img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.satya-image img:hover {
+  transform: scale(1.05);             /* subtle hover zoom */
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .react-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .satya-image {
+    flex: 0 0 80%;                     /* smaller width on mobile */
+  }
+
+  .react-content h2 {
+    font-size: 1.8rem;
+  }
+
+  .react-content h3 {
+    font-size: 1.4rem;
+  }
+}

@@ -1,0 +1,58 @@
+/* Contact Section CSS */
+.contact-section {
+  display: flex;
+  flex-wrap: wrap;
+  min-height: 400px;
+  color: rgba(255, 255, 255, 0.893);
+}
+
+/* Left side */
+.contact-left {
+  flex: 1;
+  padding: 40px;
+  background: linear-gradient(90deg, #e6007e, #f7931e); /* pink to orange */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertical center */
+  align-items: center;     /* horizontal center */
+  text-align: center;      /* center text */
+}
+
+.contact-left h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.contact-left a {
+  color: white;
+  text-decoration: underline;
+}
+
+/* Right side */
+.contact-right {
+  flex: 1;
+  padding: 40px;
+  background: linear-gradient(90deg, #f7931e, #e6007e); /* orange to pink */
+}
+
+.contact-right h2 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.contact-right form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-right input,
+.contact-right textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  font-size: 1rem;
+}
+
+/* Submit button */
+.contact-right button[type="]()

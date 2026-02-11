@@ -1,0 +1,113 @@
+/* ================= SECTION ================= */
+.js-matter {
+  padding: 80px 40px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+  margin-bottom: 60px;
+}
+
+/* FLEX LAYOUT */
+.js-container {
+  max-width: 1400px;
+  margin: auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+  flex-wrap: wrap; /* stack on mobile */
+}
+
+/* LEFT IMAGE */
+.js-image {
+  flex: 0 0 350px; /* fixed image width */
+  display: flex;
+  align-items: flex-start;
+}
+
+.js-image img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.js-image img:hover {
+  transform: scale(1.05); /* subtle hover zoom */
+}
+
+/* RIGHT TEXT */
+.js-content {
+  flex: 1 1 650px; /* flexible width */
+  text-align: left;
+  padding-left: 20px; /* space from image */
+}
+
+.js-content h2 {
+  font-size: 2.4rem;
+  margin-bottom: 20px;
+  color: #111827;
+  text-transform: uppercase; /* heading in capital letters */
+}
+
+.js-content h3 {
+  font-size: 1.6rem;
+  margin: 20px 0 12px 0;
+  color: #f7df1e; /* JavaScript yellow highlight */
+  text-transform: uppercase;
+}
+
+.js-content p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #4b5563;
+  margin-bottom: 16px;
+}
+
+.js-content ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 10px;
+}
+
+.js-content li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 12px;
+  line-height: 1.7;
+  font-size: 1.05rem;
+  color: #4b5563;
+}
+
+.js-content li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #f7df1e;
+  font-weight: bold;
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .js-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .js-image {
+    flex: 0 0 80%; /* smaller width on mobile */
+  }
+
+  .js-content h2 {
+    font-size: 1.8rem;
+  }
+
+  .js-content h3 {
+    font-size: 1.4rem;
+  }
+}

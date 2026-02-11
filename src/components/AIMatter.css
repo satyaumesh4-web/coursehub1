@@ -1,0 +1,51 @@
+/* SECTION */
+.ai-matter {
+  padding: 80px 40px;
+}
+
+/* FLEX LAYOUT */
+.ai-container {
+  max-width: 1400px;          /* MORE WIDTH */
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+/* IMAGE */
+.ai-image img {
+  width: 100%;
+  max-width: 550px;           /* BIGGER IMAGE */
+  height: auto;
+  object-fit: cover;
+}
+
+/* TEXT CONTENT */
+.ai-content {
+  max-width: 650px;
+}
+
+.ai-content h2 {
+  font-size: 2.1rem;
+  margin-bottom: 18px;
+  color: #111827;
+}
+
+.ai-content p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #4b5563;
+  margin-bottom: 16px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .ai-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .ai-image img {
+    max-width: 90%;
+  }
+}
